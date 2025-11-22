@@ -1,0 +1,1 @@
+export { RecipeIcon } from './RecipeIcon';

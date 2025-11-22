@@ -1,0 +1,17 @@
+RECIPE APP ICON INSTRUCTIONS
+============================
+
+The app is now working with a React Native-based RecipeIcon component that doesn't require the PNG file.
+
+However, if you want to generate the PNG icon for the app icon:
+
+1. Use online converter: https://convertio.co/svg-png/
+2. Upload assets/images/recipe-icon.svg
+3. Set size to 1024x1024
+4. Download and save as recipe-icon-1024.png
+
+Or use ImageMagick: magick recipe-icon.svg -resize 1024x1024 recipe-icon-1024.png
+
+The RecipeIcon component in the app will work without this PNG file as it uses React Native components instead of SVG.
+
+The SVG dependency issue has been resolved by replacing react-native-svg with pure React Native components. 

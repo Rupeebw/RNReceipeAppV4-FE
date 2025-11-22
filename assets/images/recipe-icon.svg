@@ -1,0 +1,47 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="512" cy="512" r="512" fill="#FF6B35"/>
+  
+  <!-- Cooking pot -->
+  <path d="M300 400 L724 400 L724 680 C724 720 692 752 652 752 L372 752 C332 752 300 720 300 680 Z" fill="#FFFFFF"/>
+  
+  <!-- Pot lid -->
+  <ellipse cx="512" cy="400" rx="212" ry="40" fill="#FFFFFF"/>
+  
+  <!-- Steam lines -->
+  <path d="M450 360 Q480 320 510 360" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  <path d="M510 360 Q540 320 570 360" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  <path d="M570 360 Q600 320 630 360" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  
+  <!-- Utensils -->
+  <rect x="480" y="320" width="8" height="120" rx="4" fill="#FFFFFF"/>
+  <rect x="520" y="320" width="8" height="120" rx="4" fill="#FFFFFF"/>
+  
+  <!-- Spoon handle -->
+  <rect x="540" y="320" width="6" height="80" rx="3" fill="#FFFFFF"/>
+  <!-- Spoon bowl -->
+  <ellipse cx="543" cy="410" rx="12" ry="8" fill="#FFFFFF"/>
+  
+  <!-- Fork tines -->
+  <rect x="470" y="320" width="4" height="60" rx="2" fill="#FFFFFF"/>
+  <rect x="476" y="320" width="4" height="60" rx="2" fill="#FFFFFF"/>
+  <rect x="482" y="320" width="4" height="60" rx="2" fill="#FFFFFF"/>
+  <rect x="488" y="320" width="4" height="60" rx="2" fill="#FFFFFF"/>
+  
+  <!-- Food items in pot -->
+  <circle cx="400" cy="520" r="20" fill="#FFD93D"/>
+  <circle cx="480" cy="560" r="16" fill="#FF6B6B"/>
+  <circle cx="560" cy="520" r="18" fill="#4ECDC4"/>
+  <circle cx="440" cy="600" r="14" fill="#95E1D3"/>
+  <circle cx="520" cy="620" r="12" fill="#F7DC6F"/>
+  
+  <!-- Heat flames -->
+  <path d="M350 720 Q370 680 390 720" fill="#FFD93D"/>
+  <path d="M390 720 Q410 680 430 720" fill="#FF6B6B"/>
+  <path d="M430 720 Q450 680 470 720" fill="#FFD93D"/>
+  <path d="M470 720 Q490 680 510 720" fill="#FF6B6B"/>
+  <path d="M510 720 Q530 680 550 720" fill="#FFD93D"/>
+  <path d="M550 720 Q570 680 590 720" fill="#FF6B6B"/>
+  <path d="M590 720 Q610 680 630 720" fill="#FFD93D"/>
+  <path d="M630 720 Q650 680 670 720" fill="#FF6B6B"/>
+</svg> 

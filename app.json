@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Recipe App",
+    "slug": "RNRecipeAppV4",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "rnrecipeappv4",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "icon": "./assets/images/recipe-icon-1024.png",
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/images/recipe-icon-1024.png"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/recipe-icon-1024.png",
+        "backgroundColor": "#FF6B35"
+      },
+      "edgeToEdgeEnabled": true,
+      "icon": "./assets/images/recipe-icon-1024.png"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/recipe-icon-1024.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
